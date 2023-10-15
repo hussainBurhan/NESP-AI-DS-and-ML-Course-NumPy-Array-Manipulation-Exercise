@@ -1,6 +1,8 @@
 # Import the NumPy library
 import numpy as np
 
+import utils.transport
+import utils.session
 # Create a 1-dimensional NumPy array
 a1d = np.array([1,2,3])
 
